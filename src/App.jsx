@@ -137,7 +137,7 @@ export default function App() {
         appMode === 'thin_section_live' ? (
           <ThinSectionLiveApp onBackToSelection={handleGoToSelection} onBackToDashboard={handleBackToDashboard} user={user} isBlackMode={isBlackMode} />
         ) : (
-          <PETRO AIMainApp mode={appMode} onBackToSelection={handleGoToSelection} onBackToDashboard={handleBackToDashboard} user={user} isBlackMode={isBlackMode} />
+          <PETROAIMainApp mode={appMode} onBackToSelection={handleGoToSelection} onBackToDashboard={handleBackToDashboard} user={user} isBlackMode={isBlackMode} />
         )
       )}
     </div>
@@ -452,9 +452,9 @@ function AuthScreen({ onLogin, isBlackMode }) {
                   <div className="inline-flex justify-center items-center w-16 h-16 rounded-full bg-white/5 border border-white/10 mb-4 logo-glow">
                       <Mountain size={36} className="text-[#C9A66B] fill-[#C9A66B]" />
                   </div>
-                  <h1 className="text-2xl md:text-3xl font-bold tracking-wide text-white mb-2">PETRO AI</h1>
+                  <h1 className="text-2xl md:text-3xl font-bold tracking-wide text-white mb-2">PETROAI</h1>
                   <p className="text-xs md:text-sm text-[#F5F1E8]/70 font-light">Rock Mineral and Thin Section Analysis</p>
-                  <p className="text-[10px] text-[#C9A66B]/80 font-mono tracking-wider mt-1 uppercase">Oleh PETRO AI</p>
+                  <p className="text-[10px] text-[#C9A66B]/80 font-mono tracking-wider mt-1 uppercase">Oleh PETROAI</p>
               </div>
 
               <form id="loginForm" onSubmit={handleLogin} className="space-y-5">
@@ -517,7 +517,7 @@ function AuthScreen({ onLogin, isBlackMode }) {
           <div id="register-card" className={`glass-card w-full max-w-[420px] p-8 md:p-10 mx-auto ${view !== 'register' ? 'hide-view' : ''} ${loadedCards.register ? 'loaded' : ''}`}>
               <div className="text-center mb-6">
                   <h2 className="text-2xl md:text-3xl font-bold tracking-wide text-white mb-2">Create Account</h2>
-                  <p className="text-xs md:text-sm text-[#F5F1E8]/70 font-light">Join PETRO AI for mineral analysis</p>
+                  <p className="text-xs md:text-sm text-[#F5F1E8]/70 font-light">Join PETROAI for mineral analysis</p>
               </div>
 
               <form id="registerForm" onSubmit={handleRegister} className="space-y-4">
@@ -650,7 +650,7 @@ function DashboardScreen({ onNavigateToSelection, onLogout, user, isBlackMode, t
                 <h1 className="font-bold text-xl tracking-tight flex items-center gap-2">
                    GeoExplorer
                 </h1>
-                <p className="text-[10px] text-[#C9A66B] font-mono tracking-widest uppercase mt-0.5">Pusat Pengetahuan PETRO AI</p>
+                <p className="text-[10px] text-[#C9A66B] font-mono tracking-widest uppercase mt-0.5">Pusat Pengetahuan PETROAI</p>
              </div>
           </div>
           <div className="flex items-center gap-4 md:gap-6">
@@ -676,7 +676,7 @@ function DashboardScreen({ onNavigateToSelection, onLogout, user, isBlackMode, t
           {/* Hero Section */}
           <div className="text-center max-w-4xl mx-auto mb-20 animate-in fade-in slide-in-from-bottom-4 duration-700">
              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#C9A66B]/30 bg-[#C9A66B]/10 text-[#C9A66B] text-xs font-bold uppercase tracking-wider mb-6">
-                <Sparkles size={14} /> Created by PETRO AI
+                <Sparkles size={14} /> Created by PETROAI
              </div>
              <h2 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
                 Membaca Sejarah Bumi <br/> Melalui <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#C9A66B] to-[#8A6E40]">Batuan</span>
@@ -685,7 +685,7 @@ function DashboardScreen({ onNavigateToSelection, onLogout, user, isBlackMode, t
                 Setiap batuan menyimpan cerita tentang bagaimana ia terbentuk, dari erupsi gunung berapi yang dahsyat hingga tekanan luar biasa di kerak bumi. Mari pelajari lebih dalam!
              </p>
              <button onClick={onNavigateToSelection} className="inline-flex items-center gap-3 bg-gradient-to-r from-[#C9A66B] to-[#8A6E40] text-[#1A1815] px-8 py-4 rounded-2xl font-bold text-lg hover:shadow-[0_10px_30px_rgba(201,166,107,0.3)] hover:-translate-y-1 transition-all">
-                <Scan size={22} /> Alat Analisis PETRO AI <ArrowRight size={20} />
+                <Scan size={22} /> Alat Analisis PETROAI <ArrowRight size={20} />
              </button>
           </div>
 
@@ -778,7 +778,7 @@ function DashboardScreen({ onNavigateToSelection, onLogout, user, isBlackMode, t
                    <Activity className="text-[#C9A66B]"/> Kenapa Web Ini Dibuat?
                 </h3>
                 <p className="opacity-70 leading-relaxed text-sm md:text-base space-y-4">
-                   <span className="block mb-3">Teknologi modern memberikan kemudahan yang luar biasa, namun studi mikroskopis tentang batuan seringkali masih terbatas pada fasilitas laboratorium tertutup. <b className="text-[#C9A66B]">PETRO AI Web App</b> lahir dari inisiatif untuk menjembatani jarak tersebut.</span>
+                   <span className="block mb-3">Teknologi modern memberikan kemudahan yang luar biasa, namun studi mikroskopis tentang batuan seringkali masih terbatas pada fasilitas laboratorium tertutup. <b className="text-[#C9A66B]">PETROAI Web App</b> lahir dari inisiatif untuk menjembatani jarak tersebut.</span>
                    <span className="block mb-3">Aplikasi web ini dirancang khusus untuk mempermudah identifikasi mineral dan analisis sayatan tipis batuan secara digital, responsif, dan interaktif. Kami berupaya mengubah proses pembelajaran petrologi dan mineralogi yang rumit menjadi visualisasi *dashboard* yang menarik.</span>
                    <span className="block">Dengan adanya platform simulasi *offline-ready* dan integrasi API AI, mahasiswa geologi maupun eksplorator lapangan dapat terus belajar dan menganalisis batuan kapan saja, di mana saja, tanpa harus selalu bergantung pada mikroskop fisik.</span>
                 </p>
@@ -789,13 +789,13 @@ function DashboardScreen({ onNavigateToSelection, onLogout, user, isBlackMode, t
                 <Heart className="mx-auto text-[#C9A66B] mb-6 animate-bounce" size={40} />
                 <h3 className="text-xl font-bold mb-4">Salam Hangat!</h3>
                 <p className="opacity-70 text-sm leading-relaxed italic mb-8">
-                   "Dari bumi kita belajar, untuk bumi kita mengabdi. Semoga PETRO AI mempermudah jalan eksplorasi Anda."
+                   "Dari bumi kita belajar, untuk bumi kita mengabdi. Semoga PETROAI mempermudah jalan eksplorasi Anda."
                 </p>
                 <div className="mt-auto">
                    <div className="w-12 h-1 bg-[#C9A66B] mx-auto mb-4 rounded-full"></div>
                    <p className="font-bold text-[#C9A66B] tracking-widest text-sm uppercase">Pencipta & Pengembang</p>
-                   <p className="text-base font-semibold mt-1 text-white">PETRO AI</p>
-                   <p className="text-xs mt-0.5 opacity-80">Geologi PETRO AI ITERA</p>
+                   <p className="text-base font-semibold mt-1 text-white">PETROAI</p>
+                   <p className="text-xs mt-0.5 opacity-80">Geologi PETROAI ITERA</p>
                 </div>
              </div>
           </div>
@@ -809,17 +809,17 @@ function DashboardScreen({ onNavigateToSelection, onLogout, user, isBlackMode, t
                    <Hexagon className="text-[#C9A66B]" size={20} />
                 </div>
                 <div>
-                    <h4 className="font-bold text-lg tracking-wide">PETRO AI Web App</h4>
-                    <p className="opacity-50 text-xs mt-1 uppercase tracking-wider">Created by PETRO AI</p>
+                    <h4 className="font-bold text-lg tracking-wide">PETROAI Web App</h4>
+                    <p className="opacity-50 text-xs mt-1 uppercase tracking-wider">Created by PETROAI</p>
                 </div>
              </div>
              
              <div className="text-center md:text-right">
                 <p className="opacity-70 text-sm mb-1">
-                   Diciptakan dan dikembangkan untuk studi kebumian oleh <span className="font-bold text-[#C9A66B]">PETRO AI</span>
+                   Diciptakan dan dikembangkan untuk studi kebumian oleh <span className="font-bold text-[#C9A66B]">PETROAI</span>
                 </p>
                 <p className="text-xs opacity-50">
-                   Tim Geologi PETRO AI Institut Teknologi Sumatera (ITERA)
+                   Tim Geologi PETROAI Institut Teknologi Sumatera (ITERA)
                 </p>
                 <div className="flex items-center justify-center md:justify-end gap-4 mt-3">
                    <a href="#" className="opacity-40 hover:opacity-100 transition-colors" title="Website"><Globe2 size={16}/></a>
@@ -896,7 +896,7 @@ function SelectionScreen({ onSelect, onBack, onLogout, user, isBlackMode, toggle
           </button>
 
           <div className="flex items-center gap-3">
-             <span className="font-bold text-xl tracking-tight">PETRO AI</span>
+             <span className="font-bold text-xl tracking-tight">PETROAI</span>
              <span className={`text-[10px] ${innerCardBg} px-2 py-0.5 rounded text-[#C9A66B] border border-[#C9A66B]/30`}>ANALISIS</span>
           </div>
 
@@ -914,7 +914,7 @@ function SelectionScreen({ onSelect, onBack, onLogout, user, isBlackMode, toggle
        <div className="flex-1 flex flex-col items-center justify-start md:justify-center py-10 md:py-0 max-w-6xl mx-auto w-full relative z-10 shrink-0 px-6">
           <div className="text-center mb-12 space-y-4">
              <h1 className="text-4xl md:text-5xl font-bold tracking-tight">Pilih Metode Analisis</h1>
-             <p className="opacity-60 text-lg max-w-2xl mx-auto">Pilih jenis sampel yang akan Anda identifikasi menggunakan engine PETRO AI.</p>
+             <p className="opacity-60 text-lg max-w-2xl mx-auto">Pilih jenis sampel yang akan Anda identifikasi menggunakan engine PETROAI.</p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full pb-10">
@@ -962,7 +962,7 @@ function InteractiveGrid({ gridData, selectedCell, onSelect, ringClass = 'ring-[
 }
 
 // --- 4. MAIN APP (LAYER 4 - ALAT ANALISIS LAMA) ---
-function PETRO AIMainApp({ mode, onBackToSelection, onBackToDashboard, user, isBlackMode }) {
+function PETROAIMainApp({ mode, onBackToSelection, onBackToDashboard, user, isBlackMode }) {
   const isThinSection = mode === 'thin_section';
 
   // --- STATE ---
@@ -1174,7 +1174,7 @@ PENTING: Jawab HANYA menggunakan format JSON yang valid. Struktur JSON harus per
                <div className="w-8 h-8 rounded-lg flex items-center justify-center text-[#1A1815] mr-0 md:mr-3 shrink-0" style={{backgroundColor: config.colorCode}}>
                   {mode === 'thin_section' ? <Microscope size={18} /> : mode === 'rock' ? <Mountain size={18} /> : <Gem size={18} />}
                </div>
-               <span className="hidden md:block font-bold tracking-tight">PETRO AI</span>
+               <span className="hidden md:block font-bold tracking-tight">PETROAI</span>
             </div>
             
             <div className="p-4 space-y-2">
@@ -1334,7 +1334,7 @@ PENTING: Jawab HANYA menggunakan format JSON yang valid. Struktur JSON harus per
                            <button onClick={analyzeSample} disabled={loading || (analysisMode==='image' && !pplImage)} 
                               className="w-full text-[#1A1815] font-bold py-3.5 rounded-xl hover:shadow-[0_0_20px_rgba(201,166,107,0.4)] hover:-translate-y-0.5 active:translate-y-0 transition-all flex justify-center items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed bg-gradient-to-r from-[#C9A66B] to-[#8A6E40]">
                               {loading ? <Scan className="animate-spin" size={20} /> : <Sparkles size={20} />}
-                              {loading ? loadingStep : "Mulai Analisis PETRO AI AI"}
+                              {loading ? loadingStep : "Mulai Analisis PETROAI AI"}
                            </button>
                         </div>
 
@@ -1395,7 +1395,7 @@ PENTING: Jawab HANYA menggunakan format JSON yang valid. Struktur JSON harus per
                      <div className="h-full min-h-[400px] border-2 border-dashed border-white/10 rounded-2xl flex flex-col items-center justify-center text-center p-8 bg-white/5">
                         <Hexagon size={48} className="text-white/10 mb-4" strokeWidth={1} />
                         <h3 className="text-lg font-bold opacity-50 mb-2">Belum Ada Hasil</h3>
-                        <p className="text-sm opacity-30 max-w-sm">Unggah media dan klik tombol analisis untuk melihat klasifikasi sampel dari PETRO AI Engine.</p>
+                        <p className="text-sm opacity-30 max-w-sm">Unggah media dan klik tombol analisis untuk melihat klasifikasi sampel dari PETROAI Engine.</p>
                      </div>
                   )}
                </div>
